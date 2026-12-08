@@ -1,0 +1,241 @@
+{
+    "700060406": [
+        {
+            "id": "oladi_s_myusli_i_yablokami",
+            "slot": "snack",
+            "timeMin": 30,
+            "equipment": [
+                "stove"
+            ],
+            "tags": [
+                "vegetarian"
+            ],
+            "batch": true,
+            "keep": 1,
+            "freeze": true,
+            "image": "/media/recipe/2026/09/5d486e619423b73b12950bf7.webp",
+            "title": "Оладьи с мюсли и яблоками",
+            "description": "Оладьи на кефире с мюсли и тёртым яблоком, жарятся на сковороде.",
+            "steps": [
+                "Мюсли залить кефиром и оставить на 15–20 минут, чтобы хлопья набухли.",
+                "Добавить яйцо, сахар и ванильный сахар, перемешать.",
+                "Яблоко натереть на крупной тёрке и ввести в массу.",
+                "Всыпать муку с содой и перемешать до густоты сметаны.",
+                "Разогреть сковороду с маслом на среднем огне.",
+                "Выкладывать тесто ложкой и жарить по 3 минуты с каждой стороны до золотистой корочки."
+            ],
+            "slotLabel": "Перекус",
+            "ingredients": [
+                {
+                    "ingredientId": "muesli",
+                    "name": "Мюсли",
+                    "amount": 25,
+                    "unit": "g",
+                    "pantry": false
+                },
+                {
+                    "ingredientId": "kefir",
+                    "name": "Кефир",
+                    "amount": 80,
+                    "unit": "ml",
+                    "pantry": false,
+                    "image": "/images/ingredients/kefir.webp"
+                },
+                {
+                    "ingredientId": "sugar",
+                    "name": "Сахар",
+                    "amount": 3,
+                    "unit": "g",
+                    "pantry": true,
+                    "image": "/images/ingredients/sugar.webp"
+                },
+                {
+                    "ingredientId": "vanilla_sugar",
+                    "name": "Ванильный сахар",
+                    "amount": 2,
+                    "unit": "g",
+                    "pantry": true,
+                    "image": "/images/ingredients/vanilla_sugar.webp"
+                },
+                {
+                    "ingredientId": "eggs",
+                    "name": "Яйца куриные",
+                    "amount": 0.5,
+                    "unit": "pcs",
+                    "pantry": false,
+                    "image": "/images/ingredients/eggs.webp"
+                },
+                {
+                    "ingredientId": "apple",
+                    "name": "Яблоки",
+                    "amount": 75,
+                    "unit": "g",
+                    "pantry": false,
+                    "image": "/images/ingredients/apple.webp"
+                },
+                {
+                    "ingredientId": "flour",
+                    "name": "Мука пшеничная",
+                    "amount": 30,
+                    "unit": "g",
+                    "pantry": true,
+                    "image": "/images/ingredients/flour.webp"
+                },
+                {
+                    "ingredientId": "baking_soda",
+                    "name": "Сода пищевая",
+                    "amount": 2,
+                    "unit": "g",
+                    "pantry": true
+                },
+                {
+                    "ingredientId": "sunflower_oil",
+                    "name": "Масло подсолнечное",
+                    "amount": 10,
+                    "unit": "ml",
+                    "pantry": true,
+                    "image": "/images/ingredients/sunflower_oil.webp"
+                }
+            ],
+            "kcal": 421.25,
+            "protein": 11.365,
+            "fat": 16.620000000000005,
+            "carb": 56.054,
+            "cost": 39,
+            "stats": {
+                "likes": 0,
+                "comments": 0,
+                "favorites": 0,
+                "liked": false,
+                "favorite": false,
+                "rating": 0,
+                "ratings": 0,
+                "myRating": 0
+            }
+        },
+        {
+            "id": "vd_shrimp_garlic_butter_rice",
+            "slot": "dinner",
+            "timeMin": 20,
+            "equipment": [
+                "stove"
+            ],
+            "tags": [
+                "seafood",
+                "quick",
+                "festive",
+                "protein"
+            ],
+            "batch": false,
+            "keep": 1,
+            "image": "/images/recipes/vd_shrimp_garlic_butter_rice.webp",
+            "notes": {
+                "en": {
+                    "why": "Heat the garlic for only 30 seconds so it doesn't turn bitter or tint the butter yellow. If it darkens, the taste becomes sharp and unpleasant.",
+                    "swaps": "Use vegetable oil (15 ml) instead of butter. The taste will be more neutral, but the shrimp won't brown. Replace the parsley with dill (5 g) for a brighter aroma.",
+                    "mistakes": "You'll overcook the shrimp if you keep them on the heat longer than 3 minutes. They turn tough and lose their pink color.",
+                    "keep": "Keep the rice with shrimp in the fridge for no more than 2 days. Reheat in a pan with a drop of oil for 2 minutes, adding a little water.",
+                    "serve": "Serve with cold white wine or a simple cucumber and sour cream salad for lunch or a light dinner."
+                },
+                "ru": {
+                    "why": "Чеснок прогревают только 30 секунд, чтобы не горчил и не окрасил масло жёлтым. Если он потемнеет, вкус станет резким и неприятным.",
+                    "swaps": "За сливочное масло возьми растительное (15 мл) — вкус будет нейтральнее, но креветки не подрумянятся. Петрушку замени на укроп (5 г) для более яркого аромата.",
+                    "mistakes": "Креветки пережаришь, если будешь держать их на огне дольше 3 минут — они станут жёсткими и потеряют розовый цвет.",
+                    "keep": "Храни рис с креветками в холодильнике не дольше 2 дней. Разогревай на сковороде с каплей масла 2 минуты, добавив немного воды.",
+                    "serve": "Подавай с холодным белым вином или простым салатом из огурцов и сметаны на обед или лёгкий ужин."
+                }
+            },
+            "title": "Креветки в чесночном масле с рисом",
+            "description": "Крупные креветки быстро прогреваются в чесночном масле и подаются с рассыпчатым басмати. Лимон и петрушка делают вкус свежим.",
+            "steps": [
+                "Промыть рис, залить 110 мл воды, посолить и варить под крышкой 12 минут на слабом огне до впитывания воды.",
+                "Снять рис с огня и оставить под крышкой на 5 минут, затем разрыхлить вилкой.",
+                "Креветки обсушить, чеснок мелко нарезать, петрушку порубить, из лимона выжать сок.",
+                "Растопить сливочное масло на сковороде, добавить чеснок и прогреть 30 секунд без потемнения.",
+                "Выложить креветки и жарить 2–3 минуты, пока они станут розовыми и упругими.",
+                "Добавить лимонный сок, петрушку и перец, перемешать и подать креветки с рисом."
+            ],
+            "slotLabel": "Ужин",
+            "ingredients": [
+                {
+                    "ingredientId": "shrimp",
+                    "name": "Креветки очищенные",
+                    "amount": 150,
+                    "unit": "g",
+                    "pantry": false,
+                    "image": "/images/ingredients/shrimp.webp"
+                },
+                {
+                    "ingredientId": "rice_basmati",
+                    "name": "Рис басмати",
+                    "amount": 55,
+                    "unit": "g",
+                    "pantry": false
+                },
+                {
+                    "ingredientId": "butter",
+                    "name": "Масло сливочное",
+                    "amount": 15,
+                    "unit": "g",
+                    "pantry": false,
+                    "image": "/images/ingredients/butter.webp"
+                },
+                {
+                    "ingredientId": "garlic",
+                    "name": "Чеснок",
+                    "amount": 5,
+                    "unit": "g",
+                    "pantry": false,
+                    "image": "/images/ingredients/garlic.webp"
+                },
+                {
+                    "ingredientId": "lemon",
+                    "name": "Лимон",
+                    "amount": 30,
+                    "unit": "g",
+                    "pantry": false,
+                    "image": "/images/ingredients/lemon.webp"
+                },
+                {
+                    "ingredientId": "parsley",
+                    "name": "Петрушка",
+                    "amount": 5,
+                    "unit": "g",
+                    "pantry": false,
+                    "image": "/images/ingredients/parsley.webp"
+                },
+                {
+                    "ingredientId": "salt",
+                    "name": "Соль",
+                    "amount": 2,
+                    "unit": "g",
+                    "pantry": true,
+                    "image": "/images/ingredients/salt.webp"
+                },
+                {
+                    "ingredientId": "black_pepper",
+                    "name": "Перец чёрный молотый",
+                    "amount": 1,
+                    "unit": "g",
+                    "pantry": true,
+                    "image": "/images/ingredients/black_pepper.webp"
+                }
+            ],
+            "kcal": 465.15999999999997,
+            "protein": 35.415000000000006,
+            "fat": 15.123,
+            "carb": 47.52,
+            "cost": 239,
+            "stats": {
+                "likes": 0,
+                "comments": 0,
+                "favorites": 1,
+                "liked": false,
+                "favorite": false,
+                "rating": 0,
+                "ratings": 0,
+                "myRating": 0
+            }
+        }
+    ]
+}
